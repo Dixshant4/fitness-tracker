@@ -1,4 +1,4 @@
-import { openDB, seedIfEmpty } from "./db.js";
+import { openDB, seedIfEmpty, migrateLegacyIngredients } from "./db.js";
 import { render as renderFood } from "./food.js";
 import { render as renderGym } from "./gym.js";
 import { render as renderHistory } from "./history.js";
@@ -39,6 +39,7 @@ async function registerServiceWorker() {
 async function main() {
   await openDB();
   await seedIfEmpty();
+  await migrateLegacyIngredients();
   await showTab("food");
   registerServiceWorker();
 }

@@ -49,15 +49,54 @@ def parse_number(s):
         return None
 
 
-def singularize_unit(word):
-    w = word.strip()
-    low = w.lower()
-    irregular = {"tomatoes": "tomato", "potatoes": "potato", "leaves": "leaf"}
-    if low in irregular:
-        return irregular[low]
-    if low.endswith("s") and not low.endswith("ss") and len(low) > 3:
-        return w[:-1]
-    return w
+# The user's notes record the calories of a SERVING for these items (e.g. "1
+# avocado: 240 cal") rather than a weight, because that's how they appeared in
+# Apple Notes. But calories-per-gram is the more durable number (it doesn't
+# drift with brand/serving-size the way a per-serving number does), so every
+# ingredient in the app is per-gram - the user weighs what they eat and edits
+# these estimates in Settings once they check an actual label.
+#
+# These are reasonable generic estimates (Cal per 100g), NOT derived from the
+# user's notes - flagged to the user as a starting point to verify/edit.
+NAME_ALIASES = {
+    "onion": "Onion", "onions": "Onion", "medium onion": "Onion",
+    "tomato": "Tomato", "tomatoes": "Tomato",
+    "green bell peppers": "Bell pepper", "bell pepper": "Bell pepper",
+    "brocoli": "Broccoli", "broccoli": "Broccoli",
+    "cheese slices": "Cheese", "cheese slice": "Cheese",
+    "bread slices": "Bread", "bread slice": "Bread",
+    "scoop": "Protein powder",
+    "milk/water half": "Milk", "milk": "Milk",
+    "mandarin": "Mandarin",
+    "flavoured oats": "Flavoured oats",
+    "rolled oats quaker": "Rolled oats (Quaker)",
+    "chia seeds": "Chia seeds",
+    "fruits": "Mixed fruit",
+    "mushroom": "Mushroom",
+    "oil": "Cooking oil",
+    "tofu": "Tofu",
+    "basil paste": "Basil paste / pesto",
+    "roti": "Roti",
+    "avocado": "Avocado",
+}
+
+NUTRITION_PER_100G = {
+    "onion": 40, "tomato": 18, "bell pepper": 20, "broccoli": 34,
+    "cheese": 400, "bread": 265, "protein powder": 380, "milk": 60,
+    "mandarin": 47, "flavoured oats": 390, "rolled oats (quaker)": 389,
+    "chia seeds": 486, "mixed fruit": 50, "mushroom": 22, "cooking oil": 884,
+    "tofu": 76, "basil paste / pesto": 450, "roti": 300, "avocado": 160,
+}
+GENERIC_FALLBACK_PER_100G = 150  # unknown food with no recorded weight - very rough, edit in Settings
+
+
+def canonical_ingredient_name(raw_name):
+    return NAME_ALIASES.get(raw_name.strip().lower(), raw_name.strip().title())
+
+
+def estimate_cal_per_gram(canonical_name):
+    per_100g = NUTRITION_PER_100G.get(canonical_name.lower(), GENERIC_FALLBACK_PER_100G)
+    return per_100g / 100.0
 
 
 def read_rtf_text(path):
@@ -98,8 +137,7 @@ COMPONENT_PATTERNS = [
 ]
 
 
-def get_or_create_ingredient(registry, order, name, calorie_type, cal_per_gram=None,
-                              cal_per_unit=None, unit_label=None):
+def get_or_create_ingredient(registry, order, name, calorie_type, cal_per_gram=None):
     key = name.strip().lower()
     if key in registry:
         return registry[key]["id"], registry[key]
@@ -118,9 +156,6 @@ def get_or_create_ingredient(registry, order, name, calorie_type, cal_per_gram=N
     }
     if calorie_type == "perGram":
         ing["calPerGram"] = round(cal_per_gram, 4)
-    elif calorie_type == "perUnit":
-        ing["calPerUnit"] = round(cal_per_unit, 2)
-        ing["unitLabel"] = unit_label or "unit"
     registry[key] = ing
     order.append(key)
     return ing_id, ing
@@ -165,25 +200,24 @@ def parse_component_line(line, meal_name, registry, order):
             name = g["name"].strip()
             count = parse_number(g["count"])
             cal = parse_number(g["cal"])
-            unit_label = singularize_unit(name.split()[-1]) if name.split() else "unit"
-            cal_per_unit = (cal / count) if (cal is not None and count) else 0
-            ing_id, _ = get_or_create_ingredient(registry, order, name, "perUnit",
-                                                  cal_per_unit=cal_per_unit, unit_label=unit_label)
-            return {"ingredientId": ing_id, "name": name, "quantity": count,
+            canon = canonical_ingredient_name(name)
+            ing_id, _ = get_or_create_ingredient(registry, order, canon, "perGram",
+                                                  cal_per_gram=estimate_cal_per_gram(canon))
+            return {"ingredientId": ing_id, "name": canon, "quantity": count,
                     "qtyType": "units", "fixedCal": cal}
 
         if kind == "name_cal_per_piece":
             name = g["name"].strip()
             cal = parse_number(g["cal"])
-            ing_id, _ = get_or_create_ingredient(registry, order, name, "perUnit",
-                                                  cal_per_unit=cal, unit_label="piece")
-            return {"ingredientId": ing_id, "name": name, "quantity": 1,
+            canon = canonical_ingredient_name(name)
+            ing_id, _ = get_or_create_ingredient(registry, order, canon, "perGram",
+                                                  cal_per_gram=estimate_cal_per_gram(canon))
+            return {"ingredientId": ing_id, "name": canon, "quantity": 1,
                     "qtyType": "units", "fixedCal": cal}
 
         if kind == "name_count_unit_no_cal":
             name = g["name"].strip()
             count = parse_number(g["count"])
-            unit_label = singularize_unit(g["unit"])
             ing_id, _ = get_or_create_ingredient(registry, order, name, "none")
             return {"ingredientId": ing_id, "name": name, "quantity": count,
                     "qtyType": "units", "fixedCal": 0}
@@ -191,9 +225,10 @@ def parse_component_line(line, meal_name, registry, order):
         if kind == "name_cal_no_count":
             name = g["name"].strip()
             cal = parse_number(g["cal"])
-            ing_id, _ = get_or_create_ingredient(registry, order, name, "perUnit",
-                                                  cal_per_unit=cal, unit_label="serving")
-            return {"ingredientId": ing_id, "name": name, "quantity": 1,
+            canon = canonical_ingredient_name(name)
+            ing_id, _ = get_or_create_ingredient(registry, order, canon, "perGram",
+                                                  cal_per_gram=estimate_cal_per_gram(canon))
+            return {"ingredientId": ing_id, "name": canon, "quantity": 1,
                     "qtyType": "units", "fixedCal": cal}
 
     return None

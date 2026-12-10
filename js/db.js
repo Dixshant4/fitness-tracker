@@ -149,3 +149,30 @@ export async function seedIfEmpty() {
   await setSetting("calorieGoal", seed.settings?.calorieGoal ?? 1900);
   return true;
 }
+
+// Earlier versions of this app stored some ingredients as "perUnit" (fixed
+// calories per piece/slice/serving). The app moved to per-gram-only
+// ingredients, so this patches up any such leftover records on an existing
+// install - seedIfEmpty() only runs once (when the store is empty), so a
+// phone that already seeded the old data would otherwise keep broken
+// records forever.
+const LEGACY_NUTRITION_PER_100G = {
+  onion: 40, tomato: 18, "bell pepper": 20, broccoli: 34,
+  cheese: 400, bread: 265, "protein powder": 380, milk: 60,
+  mandarin: 47, "flavoured oats": 390, "rolled oats (quaker)": 389,
+  "chia seeds": 486, "mixed fruit": 50, mushroom: 22, "cooking oil": 884,
+  tofu: 76, "basil paste / pesto": 450, roti: 300, avocado: 160,
+};
+
+export async function migrateLegacyIngredients() {
+  const ingredients = await getAll("ingredients");
+  const legacy = ingredients.filter((i) => i.calorieType === "perUnit");
+  if (!legacy.length) return 0;
+
+  for (const ing of legacy) {
+    const per100g = LEGACY_NUTRITION_PER_100G[ing.name.toLowerCase()] ?? 150;
+    const migrated = { id: ing.id, name: ing.name, calorieType: "perGram", calPerGram: per100g / 100 };
+    await put("ingredients", migrated);
+  }
+  return legacy.length;
+}

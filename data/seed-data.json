@@ -21,9 +21,8 @@
     {
       "id": "ing_onion",
       "name": "Onion",
-      "calorieType": "perUnit",
-      "calPerUnit": 45,
-      "unitLabel": "serving"
+      "calorieType": "perGram",
+      "calPerGram": 0.4
     },
     {
       "id": "ing_coriander",
@@ -37,81 +36,64 @@
       "calorieType": "none"
     },
     {
-      "id": "ing_cheese_slices",
-      "name": "cheese slices",
-      "calorieType": "perUnit",
-      "calPerUnit": 80.0,
-      "unitLabel": "slice"
+      "id": "ing_cheese",
+      "name": "Cheese",
+      "calorieType": "perGram",
+      "calPerGram": 4.0
     },
     {
-      "id": "ing_bread_slices",
-      "name": "bread slices",
-      "calorieType": "perUnit",
-      "calPerUnit": 110.0,
-      "unitLabel": "slice"
+      "id": "ing_bread",
+      "name": "Bread",
+      "calorieType": "perGram",
+      "calPerGram": 2.65
     },
     {
       "id": "ing_avocado",
-      "name": "avocado",
-      "calorieType": "perUnit",
-      "calPerUnit": 240.0,
-      "unitLabel": "avocado"
+      "name": "Avocado",
+      "calorieType": "perGram",
+      "calPerGram": 1.6
     },
     {
-      "id": "ing_scoop",
-      "name": "scoop",
-      "calorieType": "perUnit",
-      "calPerUnit": 120.0,
-      "unitLabel": "scoop"
-    },
-    {
-      "id": "ing_milk_water_half",
-      "name": "milk/water half",
-      "calorieType": "perUnit",
-      "calPerUnit": 65,
-      "unitLabel": "serving"
-    },
-    {
-      "id": "ing_mandarin",
-      "name": "Mandarin",
-      "calorieType": "perUnit",
-      "calPerUnit": 40,
-      "unitLabel": "piece"
+      "id": "ing_protein_powder",
+      "name": "Protein powder",
+      "calorieType": "perGram",
+      "calPerGram": 3.8
     },
     {
       "id": "ing_milk",
       "name": "Milk",
-      "calorieType": "perUnit",
-      "calPerUnit": 90,
-      "unitLabel": "serving"
+      "calorieType": "perGram",
+      "calPerGram": 0.6
+    },
+    {
+      "id": "ing_mandarin",
+      "name": "Mandarin",
+      "calorieType": "perGram",
+      "calPerGram": 0.47
     },
     {
       "id": "ing_flavoured_oats",
       "name": "Flavoured oats",
-      "calorieType": "perUnit",
-      "calPerUnit": 110,
-      "unitLabel": "serving"
+      "calorieType": "perGram",
+      "calPerGram": 3.9
     },
     {
       "id": "ing_rolled_oats_quaker",
-      "name": "Rolled oats Quaker",
-      "calorieType": "perUnit",
-      "calPerUnit": 150,
-      "unitLabel": "serving"
+      "name": "Rolled oats (Quaker)",
+      "calorieType": "perGram",
+      "calPerGram": 3.89
     },
     {
       "id": "ing_chia_seeds",
-      "name": "chia seeds",
-      "calorieType": "perUnit",
-      "calPerUnit": 40,
-      "unitLabel": "serving"
+      "name": "Chia seeds",
+      "calorieType": "perGram",
+      "calPerGram": 4.86
     },
     {
-      "id": "ing_fruits",
-      "name": "Fruits",
-      "calorieType": "perUnit",
-      "calPerUnit": 170,
-      "unitLabel": "serving"
+      "id": "ing_mixed_fruit",
+      "name": "Mixed fruit",
+      "calorieType": "perGram",
+      "calPerGram": 0.5
     },
     {
       "id": "ing_pasta",
@@ -122,65 +104,44 @@
     {
       "id": "ing_mushroom",
       "name": "Mushroom",
-      "calorieType": "perUnit",
-      "calPerUnit": 50,
-      "unitLabel": "serving"
+      "calorieType": "perGram",
+      "calPerGram": 0.22
     },
     {
-      "id": "ing_medium_onion",
-      "name": "medium onion",
-      "calorieType": "perUnit",
-      "calPerUnit": 45.0,
-      "unitLabel": "onion"
+      "id": "ing_broccoli",
+      "name": "Broccoli",
+      "calorieType": "perGram",
+      "calPerGram": 0.34
     },
     {
-      "id": "ing_brocoli",
-      "name": "Brocoli",
-      "calorieType": "perUnit",
-      "calPerUnit": 40,
-      "unitLabel": "serving"
-    },
-    {
-      "id": "ing_oil",
-      "name": "Oil",
-      "calorieType": "perUnit",
-      "calPerUnit": 120,
-      "unitLabel": "serving"
+      "id": "ing_cooking_oil",
+      "name": "Cooking oil",
+      "calorieType": "perGram",
+      "calPerGram": 8.84
     },
     {
       "id": "ing_tofu",
       "name": "Tofu",
-      "calorieType": "perUnit",
-      "calPerUnit": 360,
-      "unitLabel": "serving"
+      "calorieType": "perGram",
+      "calPerGram": 0.76
     },
     {
-      "id": "ing_basil_paste",
-      "name": "Basil paste",
-      "calorieType": "perUnit",
-      "calPerUnit": 240,
-      "unitLabel": "serving"
+      "id": "ing_basil_paste_pesto",
+      "name": "Basil paste / pesto",
+      "calorieType": "perGram",
+      "calPerGram": 4.5
     },
     {
-      "id": "ing_onions",
-      "name": "onions",
-      "calorieType": "perUnit",
-      "calPerUnit": 44.0,
-      "unitLabel": "onion"
+      "id": "ing_tomato",
+      "name": "Tomato",
+      "calorieType": "perGram",
+      "calPerGram": 0.18
     },
     {
-      "id": "ing_tomatoes",
-      "name": "tomatoes",
-      "calorieType": "perUnit",
-      "calPerUnit": 22.0,
-      "unitLabel": "tomato"
-    },
-    {
-      "id": "ing_green_bell_peppers",
-      "name": "green bell peppers",
-      "calorieType": "perUnit",
-      "calPerUnit": 24.0,
-      "unitLabel": "pepper"
+      "id": "ing_bell_pepper",
+      "name": "Bell pepper",
+      "calorieType": "perGram",
+      "calPerGram": 0.2
     },
     {
       "id": "ing_paneer",
@@ -197,9 +158,8 @@
     {
       "id": "ing_roti",
       "name": "Roti",
-      "calorieType": "perUnit",
-      "calPerUnit": 150,
-      "unitLabel": "serving"
+      "calorieType": "perGram",
+      "calPerGram": 3.0
     }
   ],
   "mealTemplates": [
@@ -259,22 +219,22 @@
       "servings": 1,
       "components": [
         {
-          "ingredientId": "ing_cheese_slices",
-          "name": "cheese slices",
+          "ingredientId": "ing_cheese",
+          "name": "Cheese",
           "quantity": 2,
           "qtyType": "units",
           "fixedCal": 160
         },
         {
-          "ingredientId": "ing_bread_slices",
-          "name": "bread slices",
+          "ingredientId": "ing_bread",
+          "name": "Bread",
           "quantity": 2,
           "qtyType": "units",
           "fixedCal": 220
         },
         {
           "ingredientId": "ing_avocado",
-          "name": "avocado",
+          "name": "Avocado",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 240
@@ -288,15 +248,15 @@
       "servings": 1,
       "components": [
         {
-          "ingredientId": "ing_scoop",
-          "name": "scoop",
+          "ingredientId": "ing_protein_powder",
+          "name": "Protein powder",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 120
         },
         {
-          "ingredientId": "ing_milk_water_half",
-          "name": "milk/water half",
+          "ingredientId": "ing_milk",
+          "name": "Milk",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 65
@@ -325,14 +285,14 @@
         },
         {
           "ingredientId": "ing_rolled_oats_quaker",
-          "name": "Rolled oats Quaker",
+          "name": "Rolled oats (Quaker)",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 150
         },
         {
           "ingredientId": "ing_chia_seeds",
-          "name": "chia seeds",
+          "name": "Chia seeds",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 40
@@ -353,8 +313,8 @@
           "fixedCal": 160
         },
         {
-          "ingredientId": "ing_fruits",
-          "name": "Fruits",
+          "ingredientId": "ing_mixed_fruit",
+          "name": "Mixed fruit",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 170
@@ -382,22 +342,22 @@
           "fixedCal": 50
         },
         {
-          "ingredientId": "ing_medium_onion",
-          "name": "medium onion",
+          "ingredientId": "ing_onion",
+          "name": "Onion",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 45
         },
         {
-          "ingredientId": "ing_brocoli",
-          "name": "Brocoli",
+          "ingredientId": "ing_broccoli",
+          "name": "Broccoli",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 40
         },
         {
-          "ingredientId": "ing_oil",
-          "name": "Oil",
+          "ingredientId": "ing_cooking_oil",
+          "name": "Cooking oil",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 120
@@ -410,8 +370,8 @@
           "fixedCal": 360
         },
         {
-          "ingredientId": "ing_basil_paste",
-          "name": "Basil paste",
+          "ingredientId": "ing_basil_paste_pesto",
+          "name": "Basil paste / pesto",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 240
@@ -425,22 +385,22 @@
       "servings": 1,
       "components": [
         {
-          "ingredientId": "ing_onions",
-          "name": "onions",
+          "ingredientId": "ing_onion",
+          "name": "Onion",
           "quantity": 3.5,
           "qtyType": "units",
           "fixedCal": 154
         },
         {
-          "ingredientId": "ing_tomatoes",
-          "name": "tomatoes",
+          "ingredientId": "ing_tomato",
+          "name": "Tomato",
           "quantity": 2.5,
           "qtyType": "units",
           "fixedCal": 55
         },
         {
-          "ingredientId": "ing_green_bell_peppers",
-          "name": "green bell peppers",
+          "ingredientId": "ing_bell_pepper",
+          "name": "Bell pepper",
           "quantity": 2,
           "qtyType": "units",
           "fixedCal": 48
@@ -453,8 +413,8 @@
           "fixedCal": 1440
         },
         {
-          "ingredientId": "ing_oil",
-          "name": "Oil",
+          "ingredientId": "ing_cooking_oil",
+          "name": "Cooking oil",
           "quantity": 1,
           "qtyType": "units",
           "fixedCal": 200

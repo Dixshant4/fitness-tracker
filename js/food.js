@@ -1,6 +1,6 @@
 import { getAll, getByIndex, put, remove, newId, todayISO, getSetting } from "./db.js";
 import { openSheet, closeSheet } from "./sheet.js";
-import { byId, round } from "./calc.js";
+import { round } from "./calc.js";
 
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({
@@ -74,7 +74,7 @@ function entrySubtext(e) {
     return e.servingsOrWeight === 1 ? "1 serving" : `${e.servingsOrWeight} servings`;
   }
   if (e.type === "ingredient") {
-    return e.qtyType === "grams" ? `${e.servingsOrWeight}g` : `${e.servingsOrWeight} ${e.unitLabel || "unit"}${e.servingsOrWeight === 1 ? "" : "s"}`;
+    return e.qtyType === "grams" ? `${e.servingsOrWeight}g` : "logged";
   }
   return "";
 }
@@ -233,9 +233,8 @@ function openIngredientSheet(root, ingredients, filter = "") {
   });
 }
 
-function ingredientSubtext(i) {
-  if (i.calorieType === "perGram") return `${i.calPerGram.toFixed(2)} Cal/g`;
-  if (i.calorieType === "perUnit") return `${round(i.calPerUnit)} Cal / ${i.unitLabel || "unit"}`;
+export function ingredientSubtext(i) {
+  if (i.calorieType === "perGram") return `${round(i.calPerGram * 100)} Cal/100g`;
   return "no significant calories";
 }
 
@@ -243,72 +242,33 @@ function openIngredientQuantitySheet(root, ing) {
   if (ing.calorieType === "none") {
     logEntry(root, {
       type: "ingredient", refId: ing.id, label: ing.name,
-      servingsOrWeight: 1, qtyType: "units", unitLabel: ing.unitLabel || "unit", calories: 0,
+      servingsOrWeight: 1, qtyType: "units", calories: 0,
     });
     return;
   }
 
-  if (ing.calorieType === "perGram") {
-    const html = `
-      <h2>${esc(ing.name)}</h2>
-      <div class="field"><label>Weight (grams)</label><input id="gram-input" type="number" inputmode="decimal" autofocus placeholder="e.g. 150" /></div>
-      <div class="calc-preview" id="calc-preview">0 <span class="unit">Cal</span></div>
-      <button class="btn btn-primary btn-block" id="confirm-add-ing">Add to today</button>
-    `;
-    openSheet(html, (content) => {
-      const input = content.querySelector("#gram-input");
-      const preview = content.querySelector("#calc-preview");
-      input.addEventListener("input", () => {
-        const g = parseFloat(input.value) || 0;
-        preview.innerHTML = `${round(g * ing.calPerGram)} <span class="unit">Cal</span>`;
-      });
-      content.querySelector("#confirm-add-ing").addEventListener("click", () => {
-        const g = parseFloat(input.value) || 0;
-        if (!g) return;
-        logEntry(root, {
-          type: "ingredient", refId: ing.id, label: ing.name,
-          servingsOrWeight: g, qtyType: "grams", calories: round(g * ing.calPerGram),
-        });
-      });
-      setTimeout(() => input.focus(), 50);
-    });
-    return;
-  }
-
-  // perUnit
-  let count = 1;
   const html = `
     <h2>${esc(ing.name)}</h2>
-    <div class="stepper">
-      <button id="count-minus">−</button>
-      <div class="stepper-value" id="count-value">1</div>
-      <button id="count-plus">+</button>
-    </div>
-    <div class="calc-preview" id="calc-preview">${round(ing.calPerUnit)} <span class="unit">Cal</span></div>
+    <div class="field"><label>Weight (grams)</label><input id="gram-input" type="number" inputmode="decimal" autofocus placeholder="e.g. 150" /></div>
+    <div class="calc-preview" id="calc-preview">0 <span class="unit">Cal</span></div>
     <button class="btn btn-primary btn-block" id="confirm-add-ing">Add to today</button>
   `;
   openSheet(html, (content) => {
-    const valueEl = content.querySelector("#count-value");
+    const input = content.querySelector("#gram-input");
     const preview = content.querySelector("#calc-preview");
-    const update = () => {
-      valueEl.textContent = count;
-      preview.innerHTML = `${round(ing.calPerUnit * count)} <span class="unit">Cal</span>`;
-    };
-    content.querySelector("#count-minus").addEventListener("click", () => {
-      count = Math.max(1, count - 1);
-      update();
-    });
-    content.querySelector("#count-plus").addEventListener("click", () => {
-      count += 1;
-      update();
+    input.addEventListener("input", () => {
+      const g = parseFloat(input.value) || 0;
+      preview.innerHTML = `${round(g * ing.calPerGram)} <span class="unit">Cal</span>`;
     });
     content.querySelector("#confirm-add-ing").addEventListener("click", () => {
+      const g = parseFloat(input.value) || 0;
+      if (!g) return;
       logEntry(root, {
         type: "ingredient", refId: ing.id, label: ing.name,
-        servingsOrWeight: count, qtyType: "units", unitLabel: ing.unitLabel,
-        calories: round(ing.calPerUnit * count),
+        servingsOrWeight: g, qtyType: "grams", calories: round(g * ing.calPerGram),
       });
     });
+    setTimeout(() => input.focus(), 50);
   });
 }
 
@@ -318,26 +278,19 @@ function openNewIngredientForm(root) {
     <div class="field"><label>Name</label><input id="ni-name" placeholder="e.g. Rice" /></div>
     <div class="field"><label>Calorie type</label>
       <select id="ni-type">
-        <option value="perGram">Per gram (I'll enter a weight)</option>
-        <option value="perUnit">Per unit (I'll enter a count)</option>
+        <option value="perGram">Has calories (I'll enter a weight each time)</option>
         <option value="none">No significant calories</option>
       </select>
     </div>
-    <div class="field" id="ni-value-field"><label id="ni-value-label">Calories per gram</label><input id="ni-value" type="number" inputmode="decimal" /></div>
-    <div class="field" id="ni-unit-field" hidden><label>Unit label (e.g. slice, piece)</label><input id="ni-unit" placeholder="piece" /></div>
+    <div class="field" id="ni-value-field"><label>Calories per 100g</label><input id="ni-value" type="number" inputmode="decimal" placeholder="e.g. 160" /></div>
     <button class="btn btn-primary btn-block" id="ni-save">Save ingredient</button>
   `;
   openSheet(html, (content) => {
     const typeSel = content.querySelector("#ni-type");
     const valueField = content.querySelector("#ni-value-field");
-    const valueLabel = content.querySelector("#ni-value-label");
-    const unitField = content.querySelector("#ni-unit-field");
 
     const syncFields = () => {
-      const t = typeSel.value;
-      valueField.hidden = t === "none";
-      unitField.hidden = t !== "perUnit";
-      valueLabel.textContent = t === "perGram" ? "Calories per gram" : "Calories per unit";
+      valueField.hidden = typeSel.value === "none";
     };
     typeSel.addEventListener("change", syncFields);
     syncFields();
@@ -348,10 +301,7 @@ function openNewIngredientForm(root) {
       if (!name) return;
       const ing = { id: newId("ing"), name, calorieType: type };
       if (type === "perGram") {
-        ing.calPerGram = parseFloat(content.querySelector("#ni-value").value) || 0;
-      } else if (type === "perUnit") {
-        ing.calPerUnit = parseFloat(content.querySelector("#ni-value").value) || 0;
-        ing.unitLabel = content.querySelector("#ni-unit").value.trim() || "unit";
+        ing.calPerGram = (parseFloat(content.querySelector("#ni-value").value) || 0) / 100;
       }
       await put("ingredients", ing);
       openIngredientQuantitySheet(root, ing);
