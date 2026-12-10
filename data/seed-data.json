@@ -1,0 +1,4881 @@
+{
+  "ingredients": [
+    {
+      "id": "ing_chickpeas",
+      "name": "chickpeas",
+      "calorieType": "perGram",
+      "calPerGram": 3.4273
+    },
+    {
+      "id": "ing_potato",
+      "name": "Potato",
+      "calorieType": "perGram",
+      "calPerGram": 1.0
+    },
+    {
+      "id": "ing_yogurt",
+      "name": "Yogurt",
+      "calorieType": "perGram",
+      "calPerGram": 0.8889
+    },
+    {
+      "id": "ing_onion",
+      "name": "Onion",
+      "calorieType": "perUnit",
+      "calPerUnit": 45,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_coriander",
+      "name": "Coriander",
+      "calorieType": "perGram",
+      "calPerGram": 0.25
+    },
+    {
+      "id": "ing_lemon_juice",
+      "name": "Lemon juice",
+      "calorieType": "none"
+    },
+    {
+      "id": "ing_cheese_slices",
+      "name": "cheese slices",
+      "calorieType": "perUnit",
+      "calPerUnit": 80.0,
+      "unitLabel": "slice"
+    },
+    {
+      "id": "ing_bread_slices",
+      "name": "bread slices",
+      "calorieType": "perUnit",
+      "calPerUnit": 110.0,
+      "unitLabel": "slice"
+    },
+    {
+      "id": "ing_avocado",
+      "name": "avocado",
+      "calorieType": "perUnit",
+      "calPerUnit": 240.0,
+      "unitLabel": "avocado"
+    },
+    {
+      "id": "ing_scoop",
+      "name": "scoop",
+      "calorieType": "perUnit",
+      "calPerUnit": 120.0,
+      "unitLabel": "scoop"
+    },
+    {
+      "id": "ing_milk_water_half",
+      "name": "milk/water half",
+      "calorieType": "perUnit",
+      "calPerUnit": 65,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_mandarin",
+      "name": "Mandarin",
+      "calorieType": "perUnit",
+      "calPerUnit": 40,
+      "unitLabel": "piece"
+    },
+    {
+      "id": "ing_milk",
+      "name": "Milk",
+      "calorieType": "perUnit",
+      "calPerUnit": 90,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_flavoured_oats",
+      "name": "Flavoured oats",
+      "calorieType": "perUnit",
+      "calPerUnit": 110,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_rolled_oats_quaker",
+      "name": "Rolled oats Quaker",
+      "calorieType": "perUnit",
+      "calPerUnit": 150,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_chia_seeds",
+      "name": "chia seeds",
+      "calorieType": "perUnit",
+      "calPerUnit": 40,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_fruits",
+      "name": "Fruits",
+      "calorieType": "perUnit",
+      "calPerUnit": 170,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_pasta",
+      "name": "Pasta",
+      "calorieType": "perGram",
+      "calPerGram": 3.57
+    },
+    {
+      "id": "ing_mushroom",
+      "name": "Mushroom",
+      "calorieType": "perUnit",
+      "calPerUnit": 50,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_medium_onion",
+      "name": "medium onion",
+      "calorieType": "perUnit",
+      "calPerUnit": 45.0,
+      "unitLabel": "onion"
+    },
+    {
+      "id": "ing_brocoli",
+      "name": "Brocoli",
+      "calorieType": "perUnit",
+      "calPerUnit": 40,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_oil",
+      "name": "Oil",
+      "calorieType": "perUnit",
+      "calPerUnit": 120,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_tofu",
+      "name": "Tofu",
+      "calorieType": "perUnit",
+      "calPerUnit": 360,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_basil_paste",
+      "name": "Basil paste",
+      "calorieType": "perUnit",
+      "calPerUnit": 240,
+      "unitLabel": "serving"
+    },
+    {
+      "id": "ing_onions",
+      "name": "onions",
+      "calorieType": "perUnit",
+      "calPerUnit": 44.0,
+      "unitLabel": "onion"
+    },
+    {
+      "id": "ing_tomatoes",
+      "name": "tomatoes",
+      "calorieType": "perUnit",
+      "calPerUnit": 22.0,
+      "unitLabel": "tomato"
+    },
+    {
+      "id": "ing_green_bell_peppers",
+      "name": "green bell peppers",
+      "calorieType": "perUnit",
+      "calPerUnit": 24.0,
+      "unitLabel": "pepper"
+    },
+    {
+      "id": "ing_paneer",
+      "name": "paneer",
+      "calorieType": "perGram",
+      "calPerGram": 3.2
+    },
+    {
+      "id": "ing_greek_yogurt_oikos_pro",
+      "name": "Greek yogurt oikos pro",
+      "calorieType": "perGram",
+      "calPerGram": 1.0
+    },
+    {
+      "id": "ing_roti",
+      "name": "Roti",
+      "calorieType": "perUnit",
+      "calPerUnit": 150,
+      "unitLabel": "serving"
+    }
+  ],
+  "mealTemplates": [
+    {
+      "id": "meal_chikkar_chole",
+      "name": "Chikkar chole",
+      "servings": 3,
+      "components": [
+        {
+          "ingredientId": "ing_chickpeas",
+          "name": "chickpeas",
+          "quantity": 227,
+          "qtyType": "grams",
+          "fixedCal": 778
+        },
+        {
+          "ingredientId": "ing_potato",
+          "name": "Potato",
+          "quantity": 150,
+          "qtyType": "grams",
+          "fixedCal": 150
+        },
+        {
+          "ingredientId": "ing_yogurt",
+          "name": "Yogurt",
+          "quantity": 90,
+          "qtyType": "grams",
+          "fixedCal": 80
+        },
+        {
+          "ingredientId": "ing_onion",
+          "name": "Onion",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 45
+        },
+        {
+          "ingredientId": "ing_coriander",
+          "name": "Coriander",
+          "quantity": 20,
+          "qtyType": "grams",
+          "fixedCal": 5
+        },
+        {
+          "ingredientId": "ing_lemon_juice",
+          "name": "Lemon juice",
+          "quantity": 3,
+          "qtyType": "units",
+          "fixedCal": 0
+        }
+      ],
+      "totalCalories": 1078
+    },
+    {
+      "id": "meal_avocado_cheese_toast",
+      "name": "Avocado cheese toast",
+      "servings": 1,
+      "components": [
+        {
+          "ingredientId": "ing_cheese_slices",
+          "name": "cheese slices",
+          "quantity": 2,
+          "qtyType": "units",
+          "fixedCal": 160
+        },
+        {
+          "ingredientId": "ing_bread_slices",
+          "name": "bread slices",
+          "quantity": 2,
+          "qtyType": "units",
+          "fixedCal": 220
+        },
+        {
+          "ingredientId": "ing_avocado",
+          "name": "avocado",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 240
+        }
+      ],
+      "totalCalories": 620
+    },
+    {
+      "id": "meal_protein_shake",
+      "name": "Protein shake",
+      "servings": 1,
+      "components": [
+        {
+          "ingredientId": "ing_scoop",
+          "name": "scoop",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 120
+        },
+        {
+          "ingredientId": "ing_milk_water_half",
+          "name": "milk/water half",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 65
+        }
+      ],
+      "totalCalories": 185
+    },
+    {
+      "id": "meal_breakfast_oats",
+      "name": "Breakfast oats",
+      "servings": 1,
+      "components": [
+        {
+          "ingredientId": "ing_milk",
+          "name": "Milk",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 90
+        },
+        {
+          "ingredientId": "ing_flavoured_oats",
+          "name": "Flavoured oats",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 110
+        },
+        {
+          "ingredientId": "ing_rolled_oats_quaker",
+          "name": "Rolled oats Quaker",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 150
+        },
+        {
+          "ingredientId": "ing_chia_seeds",
+          "name": "chia seeds",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 40
+        }
+      ],
+      "totalCalories": 350
+    },
+    {
+      "id": "meal_yogurt_fruit_bowl",
+      "name": "Yogurt fruit bowl",
+      "servings": 1,
+      "components": [
+        {
+          "ingredientId": "ing_yogurt",
+          "name": "Yogurt",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 160
+        },
+        {
+          "ingredientId": "ing_fruits",
+          "name": "Fruits",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 170
+        }
+      ],
+      "totalCalories": 330
+    },
+    {
+      "id": "meal_pasta",
+      "name": "Pasta",
+      "servings": 1,
+      "components": [
+        {
+          "ingredientId": "ing_pasta",
+          "name": "Pasta",
+          "quantity": 200,
+          "qtyType": "grams",
+          "fixedCal": 714
+        },
+        {
+          "ingredientId": "ing_mushroom",
+          "name": "Mushroom",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 50
+        },
+        {
+          "ingredientId": "ing_medium_onion",
+          "name": "medium onion",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 45
+        },
+        {
+          "ingredientId": "ing_brocoli",
+          "name": "Brocoli",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 40
+        },
+        {
+          "ingredientId": "ing_oil",
+          "name": "Oil",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 120
+        },
+        {
+          "ingredientId": "ing_tofu",
+          "name": "Tofu",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 360
+        },
+        {
+          "ingredientId": "ing_basil_paste",
+          "name": "Basil paste",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 240
+        }
+      ],
+      "totalCalories": 1569
+    },
+    {
+      "id": "meal_kadai_paneer",
+      "name": "Kadai paneer",
+      "servings": 1,
+      "components": [
+        {
+          "ingredientId": "ing_onions",
+          "name": "onions",
+          "quantity": 3.5,
+          "qtyType": "units",
+          "fixedCal": 154
+        },
+        {
+          "ingredientId": "ing_tomatoes",
+          "name": "tomatoes",
+          "quantity": 2.5,
+          "qtyType": "units",
+          "fixedCal": 55
+        },
+        {
+          "ingredientId": "ing_green_bell_peppers",
+          "name": "green bell peppers",
+          "quantity": 2,
+          "qtyType": "units",
+          "fixedCal": 48
+        },
+        {
+          "ingredientId": "ing_paneer",
+          "name": "paneer",
+          "quantity": 450,
+          "qtyType": "grams",
+          "fixedCal": 1440
+        },
+        {
+          "ingredientId": "ing_oil",
+          "name": "Oil",
+          "quantity": 1,
+          "qtyType": "units",
+          "fixedCal": 200
+        },
+        {
+          "ingredientId": "ing_greek_yogurt_oikos_pro",
+          "name": "Greek yogurt oikos pro",
+          "quantity": 150,
+          "qtyType": "grams",
+          "fixedCal": 150
+        }
+      ],
+      "totalCalories": 2050
+    }
+  ],
+  "foodLogEntries": [
+    {
+      "id": "log_2026-11-27_import",
+      "date": "2026-11-27",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 980
+    },
+    {
+      "id": "log_2026-11-28_import",
+      "date": "2026-11-28",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 1050
+    },
+    {
+      "id": "log_2026-11-29_import",
+      "date": "2026-11-29",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 1500
+    },
+    {
+      "id": "log_2026-11-30_import",
+      "date": "2026-11-30",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 2170
+    },
+    {
+      "id": "log_2026-12-01_import",
+      "date": "2026-12-01",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 2360
+    },
+    {
+      "id": "log_2026-12-02_import",
+      "date": "2026-12-02",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 1590
+    },
+    {
+      "id": "log_2026-12-03_import",
+      "date": "2026-12-03",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 2000
+    },
+    {
+      "id": "log_2026-12-04_import",
+      "date": "2026-12-04",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 1650
+    },
+    {
+      "id": "log_2026-12-05_import",
+      "date": "2026-12-05",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 1970
+    },
+    {
+      "id": "log_2026-12-06_import",
+      "date": "2026-12-06",
+      "type": "note-import",
+      "refId": null,
+      "label": "Imported from notes",
+      "servingsOrWeight": null,
+      "calories": 2000
+    }
+  ],
+  "workoutSplits": [
+    {
+      "id": "split_legs",
+      "name": "Legs",
+      "order": 1
+    },
+    {
+      "id": "split_pull",
+      "name": "Pull",
+      "order": 2
+    },
+    {
+      "id": "split_push",
+      "name": "Push",
+      "order": 3
+    },
+    {
+      "id": "split_abs",
+      "name": "Abs",
+      "order": 4
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_barbell_squats",
+      "name": "Barbell squats",
+      "defaultSplitId": "split_legs"
+    },
+    {
+      "id": "ex_leg_curl",
+      "name": "Leg curl",
+      "defaultSplitId": "split_legs"
+    },
+    {
+      "id": "ex_leg_extension",
+      "name": "Leg extension",
+      "defaultSplitId": "split_legs"
+    },
+    {
+      "id": "ex_pull_ups_assisted_weight",
+      "name": "Pull ups assisted weight",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_lat_pull_downs",
+      "name": "Lat pull downs",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_bicep_curls",
+      "name": "Bicep curls",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_lateral_raises",
+      "name": "Lateral raises",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_bench_press",
+      "name": "Bench press",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_tricep_extension",
+      "name": "Tricep extension",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_dumbell_should_press",
+      "name": "Dumbell Should press",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_incline_press",
+      "name": "Incline press",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_weighted_crunch",
+      "name": "Weighted crunch",
+      "defaultSplitId": "split_abs"
+    },
+    {
+      "id": "ex_assisted_pull_ups",
+      "name": "Assisted pull ups",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_rows",
+      "name": "Rows",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_bicep_curl",
+      "name": "Bicep curl",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_leg_raises",
+      "name": "Leg raises",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_barbell_squats_max",
+      "name": "Barbell squats max",
+      "defaultSplitId": "split_legs"
+    },
+    {
+      "id": "ex_pectoral_fly",
+      "name": "Pectoral fly",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_lat_raises",
+      "name": "Lat raises",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_bicep_curl_machine",
+      "name": "Bicep curl machine",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_leg_press",
+      "name": "Leg press",
+      "defaultSplitId": "split_legs"
+    },
+    {
+      "id": "ex_back_pulls",
+      "name": "Back pulls",
+      "defaultSplitId": "split_pull"
+    },
+    {
+      "id": "ex_calf_extension",
+      "name": "Calf extension",
+      "defaultSplitId": "split_legs"
+    },
+    {
+      "id": "ex_machine_should_press",
+      "name": "Machine Should press",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_should_press",
+      "name": "Should press",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_should_press_machine",
+      "name": "Should press machine",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_chest_press",
+      "name": "Chest press",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_abs",
+      "name": "ABS",
+      "defaultSplitId": "split_push"
+    },
+    {
+      "id": "ex_core_x2",
+      "name": "Core x2",
+      "defaultSplitId": "split_legs"
+    }
+  ],
+  "gymSessions": [
+    {
+      "id": "session_week_1_legs_1",
+      "date": null,
+      "orderIndex": 1,
+      "splitId": "split_legs",
+      "weekLabel": "Week 1",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 25,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "25pounds 5x5 sets"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 70,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 4,
+          "status": "completed",
+          "note": "70 pounds 8x4"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 90,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 4,
+          "status": "completed",
+          "note": "90 pounds 8x4"
+        }
+      ]
+    },
+    {
+      "id": "session_week_1_pull_1",
+      "date": null,
+      "orderIndex": 2,
+      "splitId": "split_pull",
+      "weekLabel": "Week 1",
+      "entries": [
+        {
+          "exerciseId": "ex_pull_ups_assisted_weight",
+          "weight": 26,
+          "weightUnit": "kgs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "26 kgs for 5 mins; 36kgs for next 5 mins"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 35,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "35 pounds"
+        },
+        {
+          "exerciseId": "ex_bicep_curls",
+          "weight": 20,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": 3,
+          "status": "completed",
+          "note": "20lbs x3"
+        },
+        {
+          "exerciseId": "ex_lateral_raises",
+          "weight": 5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "5lbs x5x5"
+        }
+      ]
+    },
+    {
+      "id": "session_week_1_push_1",
+      "date": null,
+      "orderIndex": 3,
+      "splitId": "split_push",
+      "weekLabel": "Week 1",
+      "entries": [
+        {
+          "exerciseId": "ex_bench_press",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 4,
+          "status": "completed",
+          "note": "35lbs x5x4"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 27,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 4,
+          "status": "completed",
+          "note": "27lbs x8x4"
+        },
+        {
+          "exerciseId": "ex_dumbell_should_press",
+          "weight": 20,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 4,
+          "status": "completed",
+          "note": "20lbs x8x4"
+        },
+        {
+          "exerciseId": "ex_incline_press",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "35lbs x5x5"
+        }
+      ]
+    },
+    {
+      "id": "session_week_1_abs_1",
+      "date": null,
+      "orderIndex": 4,
+      "splitId": "split_abs",
+      "weekLabel": "Week 1",
+      "entries": [
+        {
+          "exerciseId": "ex_weighted_crunch",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "50lbs x5x5"
+        }
+      ]
+    },
+    {
+      "id": "session_week_2_pull_1",
+      "date": null,
+      "orderIndex": 5,
+      "splitId": "split_pull",
+      "weekLabel": "Week 2",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": 24.5,
+          "weightUnit": "kgs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "24.5kgs 10 mins"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 85,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 4,
+          "status": "completed",
+          "note": "85pounds x8x4"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 70,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 4,
+          "status": "completed",
+          "note": "70 pounds x8x4"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 45,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "machine 45lbs"
+        },
+        {
+          "exerciseId": "ex_weighted_crunch",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": 4,
+          "status": "completed",
+          "note": "40lbsx4"
+        },
+        {
+          "exerciseId": "ex_leg_raises",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 10,
+          "sets": 2,
+          "status": "completed",
+          "note": "10x2"
+        }
+      ]
+    },
+    {
+      "id": "session_week_2_legs_1",
+      "date": null,
+      "orderIndex": 6,
+      "splitId": "split_legs",
+      "weekLabel": "Week 2",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats_max",
+          "weight": 15,
+          "weightUnit": "kgs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "15kgs each side"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 100,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100lbs x8x3, can easily do 115lbs too. Try 130 next"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 130,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 115,
+          "sets": 8,
+          "status": "completed",
+          "note": "115 x8x3. Can do 130lbs easy too"
+        }
+      ]
+    },
+    {
+      "id": "session_week_3_legs_1",
+      "date": null,
+      "orderIndex": 7,
+      "splitId": "split_legs",
+      "weekLabel": "Week 3",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats_max",
+          "weight": 40,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "40lbs each side 8x3"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 120,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "120lbs x8x3,"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 135,
+          "sets": 8,
+          "status": "completed",
+          "note": "135 x8x3."
+        }
+      ]
+    },
+    {
+      "id": "session_week_3_push_1",
+      "date": null,
+      "orderIndex": 8,
+      "splitId": "split_push",
+      "weekLabel": "Week 3",
+      "entries": [
+        {
+          "exerciseId": "ex_bench_press",
+          "weight": 37,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 3,
+          "status": "completed",
+          "note": "37lbs x5x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 30,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "30lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_dumbell_should_press",
+          "weight": 20,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "20lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 70,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "70lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "Lat raises"
+        }
+      ]
+    },
+    {
+      "id": "session_week_3_pull_1",
+      "date": null,
+      "orderIndex": 9,
+      "splitId": "split_pull",
+      "weekLabel": "Week 3",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": 44,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "44lbs 3 set every 30s for 10 mins"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": 85,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100/85pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 80,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "80 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl_machine",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "Bicep curl machine 50lbs"
+        }
+      ]
+    },
+    {
+      "id": "session_week_3_legs_2",
+      "date": null,
+      "orderIndex": 10,
+      "splitId": "split_legs",
+      "weekLabel": "Week 3",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 40,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "40lbs each side 8x3"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 127.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "127.5lbs x8x3,"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "142.5 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 1,
+          "status": "completed",
+          "note": "150lbs x8x1"
+        }
+      ]
+    },
+    {
+      "id": "session_week_4_push_1",
+      "date": null,
+      "orderIndex": 11,
+      "splitId": "split_push",
+      "weekLabel": "Week 4",
+      "entries": [
+        {
+          "exerciseId": "ex_bench_press",
+          "weight": 40,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 3,
+          "status": "completed",
+          "note": "40lbs x5x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "35lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_dumbell_should_press",
+          "weight": 20,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "20lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_4_pull_1",
+      "date": null,
+      "orderIndex": 12,
+      "splitId": "split_pull",
+      "weekLabel": "Week 4",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 10,
+          "status": "completed",
+          "note": "35.5 x10x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "100pounds x5x5"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "42.5 pounds x5x5 (hit 1 50lbs)"
+        },
+        {
+          "exerciseId": "ex_bicep_curl_machine",
+          "weight": 20,
+          "weightUnit": "lbs",
+          "weightSecondary": 15,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "Bicep curl machine 20/15lbs 5x5"
+        }
+      ]
+    },
+    {
+      "id": "session_week_4_legs_1",
+      "date": null,
+      "orderIndex": 13,
+      "splitId": "split_legs",
+      "weekLabel": "Week 4",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 40,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 4,
+          "status": "completed",
+          "note": "40lbs each side 5x4"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 127.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "127.5lbs x8x3,"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "142.5 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_4_push_2",
+      "date": null,
+      "orderIndex": 14,
+      "splitId": "split_push",
+      "weekLabel": "Week 4",
+      "entries": [
+        {
+          "exerciseId": "ex_bench_press",
+          "weight": 40,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 3,
+          "status": "completed",
+          "note": "40lbs x5x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "35lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_dumbell_should_press",
+          "weight": 25,
+          "weightUnit": "lbs",
+          "weightSecondary": 20,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "25/20lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 70,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "70lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_4_pull_2",
+      "date": null,
+      "orderIndex": 15,
+      "splitId": "split_pull",
+      "weekLabel": "Week 4",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 35,
+          "sets": 8,
+          "status": "completed",
+          "note": "27/35 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": 42.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "20 8x3"
+        },
+        {
+          "exerciseId": "ex_back_pulls",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "session_week_5_legs_1",
+      "date": null,
+      "orderIndex": 16,
+      "splitId": "split_legs",
+      "weekLabel": "Week 5",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 170,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "170lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 135,
+          "sets": 8,
+          "status": "completed",
+          "note": "135 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 127.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "127.5lbs x8x3,"
+        },
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 40,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "40lbs each side 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_5_push_1",
+      "date": null,
+      "orderIndex": 17,
+      "splitId": "split_push",
+      "weekLabel": "Week 5",
+      "entries": [
+        {
+          "exerciseId": "ex_bench_press",
+          "weight": 45,
+          "weightUnit": "lbs",
+          "weightSecondary": 35,
+          "reps": 3,
+          "sets": 5,
+          "status": "completed",
+          "note": "45/35lbs x3x5"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 115,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "115lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_machine_should_press",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "60lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": 15,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10/15lbs x8x3 (right shoulder is fine, left shoulder noise)"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 42.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5lbs x8x3 (touched 50)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_5_pull_1",
+      "date": null,
+      "orderIndex": 18,
+      "splitId": "split_pull",
+      "weekLabel": "Week 5",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 35,
+          "sets": 8,
+          "status": "completed",
+          "note": "27/35 x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "20 8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_back_pulls",
+          "weight": 45,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "45 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_5_legs_2",
+      "date": null,
+      "orderIndex": 19,
+      "splitId": "split_legs",
+      "weekLabel": "Week 5",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 45,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "45lbs each side 8x3"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 127.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "127.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "142.5 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_push_1",
+      "date": null,
+      "orderIndex": 20,
+      "splitId": "split_push",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_bench_press",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 3,
+          "status": "completed",
+          "note": "25/3545/lbs x5x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 112.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "112.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_machine_should_press",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "60lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": 15,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10/15lbs x8x3 (right shoulder is fine, left shoulder noise)"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 42.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5lbs x8x3 (touched 50)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_pull_1",
+      "date": null,
+      "orderIndex": 21,
+      "splitId": "split_pull",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "20 8x3"
+        },
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "(27+6) x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_back_pulls",
+          "weight": 45,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "45 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_legs_1",
+      "date": null,
+      "orderIndex": 22,
+      "splitId": "split_legs",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 45,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "45lbs each side 8x3"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 127.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "127.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "142.5 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_push_2",
+      "date": null,
+      "orderIndex": 23,
+      "splitId": "split_push",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_bench_press",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 3,
+          "status": "completed",
+          "note": "35lbs x5x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 115,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "115lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_machine_should_press",
+          "weight": 75,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "75lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": 15,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10/15lbs x8x3 (right shoulder is fine, left shoulder noise)"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3 (hit 57.5)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_pull_2",
+      "date": null,
+      "orderIndex": 24,
+      "splitId": "split_pull",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "25 8x3 (bar)"
+        },
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "(27) x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 1,
+          "status": "completed",
+          "note": "100pounds x8x1"
+        },
+        {
+          "exerciseId": "ex_back_pulls",
+          "weight": 35,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 1,
+          "status": "completed",
+          "note": "35 pounds x8x1"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 1,
+          "status": "completed",
+          "note": "42.5 pounds x8x1"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_legs_2",
+      "date": null,
+      "orderIndex": 25,
+      "splitId": "split_legs",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 45,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 1,
+          "status": "completed",
+          "note": "45lbs each side 8x1"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "142.5 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": 210,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190/210lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": 210,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190/210lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_push_3",
+      "date": null,
+      "orderIndex": 26,
+      "splitId": "split_push",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_bench_press",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 3,
+          "status": "completed",
+          "note": "35lbs x5x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 115,
+          "weightUnit": "lbs",
+          "weightSecondary": 130,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "115/130lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": 25,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "35/25lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": 15,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10/15lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3 (hit 57.5)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_pull_3",
+      "date": null,
+      "orderIndex": 27,
+      "splitId": "split_pull",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "(27) x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": 120,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100/120pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "75 8x3 (machine)"
+        },
+        {
+          "exerciseId": "ex_back_pulls",
+          "weight": 35,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 1,
+          "status": "completed",
+          "note": "35 pounds x8x1"
+        }
+      ]
+    },
+    {
+      "id": "session_week_6_legs_3",
+      "date": null,
+      "orderIndex": 28,
+      "splitId": "split_legs",
+      "weekLabel": "Week 6",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": 45,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "35/45lbs each side 8x3"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 142.5,
+          "weightUnit": "lbs",
+          "weightSecondary": 135,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "142.5/135lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "157.5/142.5 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": 210,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190/210lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": 210,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190/210lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_7_push_1",
+      "date": null,
+      "orderIndex": 29,
+      "splitId": "split_push",
+      "weekLabel": "Week 7",
+      "entries": [
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 115,
+          "weightUnit": "lbs",
+          "weightSecondary": 130,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "115/130lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": 15,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10/15lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 140,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "140lbs"
+        }
+      ]
+    },
+    {
+      "id": "session_week_7_pull_1",
+      "date": null,
+      "orderIndex": 30,
+      "splitId": "split_pull",
+      "weekLabel": "Week 7",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "(27/18.5) x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": 120,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100/120pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": 60,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/60 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 25,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "25lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_7_push_2",
+      "date": null,
+      "orderIndex": 31,
+      "splitId": "split_push",
+      "weekLabel": "Week 7",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 120,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "120lbs"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": 75,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "60/75lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 115,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "115lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 12.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "12.5lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_7_legs_1",
+      "date": null,
+      "orderIndex": 32,
+      "splitId": "split_legs",
+      "weekLabel": "Week 7",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": 45,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "35/45lbs each side 8x3"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 142.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "142.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "157.5 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_8_pull_1",
+      "date": null,
+      "orderIndex": 33,
+      "splitId": "split_pull",
+      "weekLabel": "Week 8",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "(27/18.5) x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": 120,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100/120pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 2,
+          "status": "completed",
+          "note": "42.5 pounds x8x2"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 25,
+          "weightUnit": "lbs",
+          "weightSecondary": 20,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "25/20lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_8_push_1",
+      "date": null,
+      "orderIndex": 34,
+      "splitId": "split_push",
+      "weekLabel": "Week 8",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 105,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "105lbs"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": 75,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "60/75lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 115,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "115lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 12.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "12.5lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_8_legs_1",
+      "date": null,
+      "orderIndex": 35,
+      "splitId": "split_legs",
+      "weekLabel": "Week 8",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": null
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": null
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": null
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "Leg press"
+        }
+      ]
+    },
+    {
+      "id": "session_week_9_pull_1",
+      "date": null,
+      "orderIndex": 36,
+      "splitId": "split_pull",
+      "weekLabel": "Week 9",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "(27/18.5) x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 2,
+          "status": "completed",
+          "note": "42.5 pounds x8x2"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 20,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "20lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_9_push_1",
+      "date": null,
+      "orderIndex": 37,
+      "splitId": "split_push",
+      "weekLabel": "Week 9",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 75,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "75lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 45,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "45lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 42.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 7.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "7.5lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_9_pull_2",
+      "date": null,
+      "orderIndex": 38,
+      "splitId": "split_pull",
+      "weekLabel": "Week 9",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 27,
+          "sets": 8,
+          "status": "completed",
+          "note": "27 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 20,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "20lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_10_push_1",
+      "date": null,
+      "orderIndex": 39,
+      "splitId": "split_push",
+      "weekLabel": "Week 10",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": 112.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90/112.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 45,
+          "weightUnit": "lbs",
+          "weightSecondary": 67.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "45/67.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": 115,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90/115lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 42.5,
+          "weightUnit": "lbs",
+          "weightSecondary": 50,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5/50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_abs",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "70"
+        }
+      ]
+    },
+    {
+      "id": "session_week_11_push_1",
+      "date": null,
+      "orderIndex": 40,
+      "splitId": "split_push",
+      "weekLabel": "Week 11",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 2,
+          "status": "completed",
+          "note": "60lbs x8x2"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 40,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "40 lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 42.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_11_pull_1",
+      "date": null,
+      "orderIndex": 41,
+      "splitId": "split_pull",
+      "weekLabel": "Week 11",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "27/18.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 75,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "75lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_11_legs_1",
+      "date": null,
+      "orderIndex": 42,
+      "splitId": "split_legs",
+      "weekLabel": "Week 11",
+      "entries": [
+        {
+          "exerciseId": "ex_barbell_squats",
+          "weight": 35,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "35lbs each side 8x3"
+        },
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 127.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "127.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "142.5 x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_11_push_2",
+      "date": null,
+      "orderIndex": 43,
+      "splitId": "split_push",
+      "weekLabel": "Week 11",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 105,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "105lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 75,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "75lbs x8x3 (can go higher)"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": 115,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90/115lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 5057.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "5057.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_abs",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": null,
+          "status": "completed",
+          "note": "70"
+        }
+      ]
+    },
+    {
+      "id": "session_week_11_pull_2",
+      "date": null,
+      "orderIndex": 44,
+      "splitId": "split_pull",
+      "weekLabel": "Week 11",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 120,
+          "weightUnit": "pounds",
+          "weightSecondary": 100,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "120/100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_12_legs_1",
+      "date": null,
+      "orderIndex": 45,
+      "splitId": "split_legs",
+      "weekLabel": "Week 12",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 135,
+          "weightUnit": "lbs",
+          "weightSecondary": 142.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "135/142.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": 157.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150/157.5lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_12_push_1",
+      "date": null,
+      "orderIndex": 46,
+      "splitId": "split_push",
+      "weekLabel": "Week 12",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 112.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "112.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 82.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "82.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 115,
+          "weightUnit": "lbs",
+          "weightSecondary": 130,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "115/130lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": 57.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/57.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_12_pull_1",
+      "date": null,
+      "orderIndex": 47,
+      "splitId": "split_pull",
+      "weekLabel": "Week 12",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 120,
+          "weightUnit": "pounds",
+          "weightSecondary": 100,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "120/100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 80,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "80lbs 8x3 (machine)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_12_legs_2",
+      "date": null,
+      "orderIndex": 48,
+      "splitId": "split_legs",
+      "weekLabel": "Week 12",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 142.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "142.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 157.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "157.5lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_12_push_2",
+      "date": null,
+      "orderIndex": 49,
+      "splitId": "split_push",
+      "weekLabel": "Week 12",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 105,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "105lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 67.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "67.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 100,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 2,
+          "status": "completed",
+          "note": "10lbs x8x2"
+        }
+      ]
+    },
+    {
+      "id": "session_week_13_pull_1",
+      "date": null,
+      "orderIndex": 50,
+      "splitId": "split_pull",
+      "weekLabel": "Week 13",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 120,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 7,
+          "sets": 3,
+          "status": "completed",
+          "note": "120pounds x7x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": 97.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90/97.5lbs 8x3 (machine)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_13_legs_1",
+      "date": null,
+      "orderIndex": 51,
+      "splitId": "split_legs",
+      "weekLabel": "Week 13",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 142.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "142.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 157.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "157.5lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_13_push_1",
+      "date": null,
+      "orderIndex": 52,
+      "splitId": "split_push",
+      "weekLabel": "Week 13",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 112.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "112.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 82.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "82.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 130,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "130lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 2,
+          "status": "completed",
+          "note": "10lbs x8x2"
+        }
+      ]
+    },
+    {
+      "id": "session_week_13_pull_2",
+      "date": null,
+      "orderIndex": 53,
+      "splitId": "split_pull",
+      "weekLabel": "Week 13",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 120,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 7,
+          "sets": 3,
+          "status": "completed",
+          "note": "120pounds x7x3 (ext time try 1x120 full then drop to 2x100)"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": 42.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": 97.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90/97.5lbs 8x3 (machine)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_14_legs_1",
+      "date": null,
+      "orderIndex": 54,
+      "splitId": "split_legs",
+      "weekLabel": "Week 14",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 142.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "142.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 157.5,
+          "weightUnit": "lbs",
+          "weightSecondary": 165,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "157.5/165lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_14_push_1",
+      "date": null,
+      "orderIndex": 55,
+      "splitId": "split_push",
+      "weekLabel": "Week 14",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 112.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "112.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 82.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "82.5lbs x8x3 (can go higher)"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 130,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "130lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 2,
+          "status": "completed",
+          "note": "10lbs x8x2"
+        }
+      ]
+    },
+    {
+      "id": "session_week_14_pull_1",
+      "date": null,
+      "orderIndex": 56,
+      "splitId": "split_pull",
+      "weekLabel": "Week 14",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3 (ext time try 1x120 full then drop to 2x100)"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90lbs 8x3 (machine)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_14_legs_2",
+      "date": null,
+      "orderIndex": 57,
+      "splitId": "split_legs",
+      "weekLabel": "Week 14",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 120,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "120bs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 170,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "170lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 170,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "170lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_14_push_2",
+      "date": null,
+      "orderIndex": 58,
+      "splitId": "split_push",
+      "weekLabel": "Week 14",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press_machine",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": 67.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "60/67.5lbs x8x3 (can go higher)"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 115,
+          "weightUnit": "lbs",
+          "weightSecondary": 130,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "115/130lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": 8,
+          "status": "completed",
+          "note": "10lbs x8x:"
+        }
+      ]
+    },
+    {
+      "id": "session_week_15_pull_1",
+      "date": null,
+      "orderIndex": 59,
+      "splitId": "split_pull",
+      "weekLabel": "Week 15",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3 (ext time try 1x120 full then drop to 2x100)"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 97.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "97.5lbs 8x3 (machine)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_15_legs_1",
+      "date": null,
+      "orderIndex": 60,
+      "splitId": "split_legs",
+      "weekLabel": "Week 15",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 120,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "120bs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 170,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "170lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 170,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "170lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_16_push_1",
+      "date": null,
+      "orderIndex": 61,
+      "splitId": "split_push",
+      "weekLabel": "Week 16",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 105,
+          "weightUnit": "lbs",
+          "weightSecondary": 75,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "105/75lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": 45,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "60/45lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 130,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "130lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": 57.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/57.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": null,
+          "sets": 8,
+          "status": "completed",
+          "note": "10lbs x8x:"
+        }
+      ]
+    },
+    {
+      "id": "session_week_16_pull_1",
+      "date": null,
+      "orderIndex": 62,
+      "splitId": "split_pull",
+      "weekLabel": "Week 16",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3 (ext time try 1x120 full then drop to 2x100)"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": 42.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 97.5,
+          "weightUnit": "lbs",
+          "weightSecondary": 75,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "97.5/75lbs 8x3 (machine)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_16_legs_1",
+      "date": null,
+      "orderIndex": 63,
+      "splitId": "split_legs",
+      "weekLabel": "Week 16",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 127.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "127.5bs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 157.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "157.5lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": 210,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190/210lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": 210,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190/210lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_core_x2",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": 2,
+          "status": "completed",
+          "note": "Core x2"
+        }
+      ]
+    },
+    {
+      "id": "session_week_16_push_2",
+      "date": null,
+      "orderIndex": 64,
+      "splitId": "split_push",
+      "weekLabel": "Week 16",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 112.5,
+          "weightUnit": "lbs",
+          "weightSecondary": 120,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "105/112.5/120lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press",
+          "weight": 75,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "75lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 130,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "skipped",
+          "note": "130lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": 57.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/57.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_16_pull_2",
+      "date": null,
+      "orderIndex": 65,
+      "splitId": "split_pull",
+      "weekLabel": "Week 16",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 10,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5/10 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3 (ext time try 1x120 full then drop to 2x100)"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": 42.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 97.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "97.5lbs 8x3 (machine)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_17_legs_1",
+      "date": null,
+      "orderIndex": 66,
+      "splitId": "split_legs",
+      "weekLabel": "Week 17",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 120,
+          "weightUnit": "lbs",
+          "weightSecondary": 135,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "120/135bs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": 165,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150/165lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_core_x2",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": 2,
+          "status": "completed",
+          "note": "Core x2"
+        }
+      ]
+    },
+    {
+      "id": "session_week_17_push_1",
+      "date": null,
+      "orderIndex": 67,
+      "splitId": "split_push",
+      "weekLabel": "Week 17",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 112.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "112.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "60lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_pectoral_fly",
+          "weight": 100,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": 57.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/57.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_17_pull_1",
+      "date": null,
+      "orderIndex": 68,
+      "splitId": "split_pull",
+      "weekLabel": "Week 17",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 10,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5/10 x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 42.5,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 97.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "97.5lbs 8x3 (machine)"
+        }
+      ]
+    },
+    {
+      "id": "session_week_18_legs_1",
+      "date": null,
+      "orderIndex": 69,
+      "splitId": "split_legs",
+      "weekLabel": "Week 18",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 120,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "120lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "150lbs x8x3."
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_core_x2",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": null,
+          "sets": 2,
+          "status": "completed",
+          "note": "Core x2"
+        }
+      ]
+    },
+    {
+      "id": "session_week_18_push_1",
+      "date": null,
+      "orderIndex": 70,
+      "splitId": "split_push",
+      "weekLabel": "Week 18",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 90,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "90lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_should_press",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "60lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": 57.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/57.5lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_18_pull_1",
+      "date": null,
+      "orderIndex": 71,
+      "splitId": "split_pull",
+      "weekLabel": "Week 18",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 10,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5/10 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 100,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "100pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": 42.5,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "50/42.5 pounds x8x3"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 25,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "25lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_18_legs_2",
+      "date": null,
+      "orderIndex": 72,
+      "splitId": "split_legs",
+      "weekLabel": "Week 18",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 145,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "145bs x5x5"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 110,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "110lbs x5x5"
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_19_push_1",
+      "date": null,
+      "orderIndex": 73,
+      "splitId": "split_push",
+      "weekLabel": "Week 19",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 120,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "120lbs x5x5"
+        },
+        {
+          "exerciseId": "ex_should_press",
+          "weight": 75,
+          "weightUnit": "lbs",
+          "weightSecondary": 60,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "75/60lbs x5x5"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": 57.5,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "50/57.5lbs x5x5"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_19_pull_1",
+      "date": null,
+      "orderIndex": 74,
+      "splitId": "split_pull",
+      "weekLabel": "Week 19",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "27.5 x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 120,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "120pounds x5x5"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "50pounds x5x5"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 25,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "25lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_19_legs_1",
+      "date": null,
+      "orderIndex": 75,
+      "splitId": "split_legs",
+      "weekLabel": "Week 19",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 145,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 3,
+          "status": "completed",
+          "note": "145bs x5x3"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 95,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 3,
+          "status": "completed",
+          "note": "95lbs x5x3"
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "190lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_19_push_2",
+      "date": null,
+      "orderIndex": 76,
+      "splitId": "split_push",
+      "weekLabel": "Week 19",
+      "entries": [
+        {
+          "exerciseId": "ex_chest_press",
+          "weight": 105,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "105lbs x5x5"
+        },
+        {
+          "exerciseId": "ex_should_press",
+          "weight": 60,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "60lbs x5x5"
+        },
+        {
+          "exerciseId": "ex_tricep_extension",
+          "weight": 50,
+          "weightUnit": "lbs",
+          "weightSecondary": 57.5,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "50/57.5lbs x5x5"
+        },
+        {
+          "exerciseId": "ex_lat_raises",
+          "weight": 10,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "10lbs x8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_19_pull_2",
+      "date": null,
+      "orderIndex": 77,
+      "splitId": "split_pull",
+      "weekLabel": "Week 19",
+      "entries": [
+        {
+          "exerciseId": "ex_assisted_pull_ups",
+          "weight": null,
+          "weightUnit": null,
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 8,
+          "status": "completed",
+          "note": "18.5x8x3"
+        },
+        {
+          "exerciseId": "ex_lat_pull_downs",
+          "weight": 120,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "120pounds x5x5"
+        },
+        {
+          "exerciseId": "ex_rows",
+          "weight": 50,
+          "weightUnit": "pounds",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "50pounds x5x5"
+        },
+        {
+          "exerciseId": "ex_bicep_curl",
+          "weight": 25,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "completed",
+          "note": "25lbs 8x3"
+        }
+      ]
+    },
+    {
+      "id": "session_week_20_legs_1",
+      "date": null,
+      "orderIndex": 78,
+      "splitId": "split_legs",
+      "weekLabel": "Week 20",
+      "entries": [
+        {
+          "exerciseId": "ex_leg_extension",
+          "weight": 150,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "150bs x5x5"
+        },
+        {
+          "exerciseId": "ex_leg_curl",
+          "weight": 172.5,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 5,
+          "sets": 5,
+          "status": "completed",
+          "note": "172.5lbs x5x5"
+        },
+        {
+          "exerciseId": "ex_leg_press",
+          "weight": 210,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 2,
+          "status": "completed",
+          "note": "210lbs x8x2"
+        },
+        {
+          "exerciseId": "ex_calf_extension",
+          "weight": 190,
+          "weightUnit": "lbs",
+          "weightSecondary": null,
+          "reps": 8,
+          "sets": 3,
+          "status": "skipped",
+          "note": "190lbs x8x3"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "calorieGoal": 1900
+  }
+}
