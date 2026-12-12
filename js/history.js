@@ -23,7 +23,9 @@ export async function render(root) {
 
   const byDate = {};
   for (const e of entries) {
-    byDate[e.date] = (byDate[e.date] || 0) + (e.calories || 0);
+    const d = byDate[e.date] || (byDate[e.date] = { cal: 0, protein: 0 });
+    d.cal += e.calories || 0;
+    d.protein += e.protein || 0;
   }
   const days = Object.keys(byDate).sort((a, b) => b.localeCompare(a)).slice(0, 30);
 
@@ -41,11 +43,15 @@ export async function render(root) {
     foodList.innerHTML = `<div class="empty-state">No food history yet.</div>`;
   } else {
     foodList.innerHTML = days.map((d) => {
-      const total = round(byDate[d]);
+      const total = round(byDate[d].cal);
+      const protein = round(byDate[d].protein);
       const over = total > goal;
       return `
         <div class="list-row">
-          <div class="row-title">${esc(d)}</div>
+          <div>
+            <div class="row-title">${esc(d)}</div>
+            ${protein ? `<div class="row-sub">${protein}g protein</div>` : ""}
+          </div>
           <div class="row-cal" style="color:${over ? "var(--bad)" : "var(--good)"}">${total.toLocaleString()} / ${goal.toLocaleString()}</div>
         </div>
       `;

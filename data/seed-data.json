@@ -4,31 +4,36 @@
       "id": "ing_chickpeas",
       "name": "chickpeas",
       "calorieType": "perGram",
-      "calPerGram": 3.4273
+      "calPerGram": 3.4273,
+      "proteinPerGram": 0.07
     },
     {
       "id": "ing_potato",
       "name": "Potato",
       "calorieType": "perGram",
-      "calPerGram": 1.0
+      "calPerGram": 1.0,
+      "proteinPerGram": 0.02
     },
     {
       "id": "ing_yogurt",
       "name": "Yogurt",
       "calorieType": "perGram",
-      "calPerGram": 0.8889
+      "calPerGram": 0.8889,
+      "proteinPerGram": 0.035
     },
     {
       "id": "ing_onion",
       "name": "Onion",
       "calorieType": "perGram",
-      "calPerGram": 0.4
+      "calPerGram": 0.4,
+      "proteinPerGram": 0.011
     },
     {
       "id": "ing_coriander",
       "name": "Coriander",
       "calorieType": "perGram",
-      "calPerGram": 0.25
+      "calPerGram": 0.25,
+      "proteinPerGram": 0.021
     },
     {
       "id": "ing_lemon_juice",
@@ -39,127 +44,148 @@
       "id": "ing_cheese",
       "name": "Cheese",
       "calorieType": "perGram",
-      "calPerGram": 4.0
+      "calPerGram": 4.0,
+      "proteinPerGram": 0.25
     },
     {
       "id": "ing_bread",
       "name": "Bread",
       "calorieType": "perGram",
-      "calPerGram": 2.65
+      "calPerGram": 2.65,
+      "proteinPerGram": 0.09
     },
     {
       "id": "ing_avocado",
       "name": "Avocado",
       "calorieType": "perGram",
-      "calPerGram": 1.6
+      "calPerGram": 1.6,
+      "proteinPerGram": 0.02
     },
     {
       "id": "ing_protein_powder",
       "name": "Protein powder",
       "calorieType": "perGram",
-      "calPerGram": 3.8
+      "calPerGram": 3.8,
+      "proteinPerGram": 0.7
     },
     {
       "id": "ing_milk",
       "name": "Milk",
       "calorieType": "perGram",
-      "calPerGram": 0.6
+      "calPerGram": 0.6,
+      "proteinPerGram": 0.034
     },
     {
       "id": "ing_mandarin",
       "name": "Mandarin",
       "calorieType": "perGram",
-      "calPerGram": 0.47
+      "calPerGram": 0.47,
+      "proteinPerGram": 0.008
     },
     {
       "id": "ing_flavoured_oats",
       "name": "Flavoured oats",
       "calorieType": "perGram",
-      "calPerGram": 3.9
+      "calPerGram": 3.9,
+      "proteinPerGram": 0.1
     },
     {
       "id": "ing_rolled_oats_quaker",
       "name": "Rolled oats (Quaker)",
       "calorieType": "perGram",
-      "calPerGram": 3.89
+      "calPerGram": 3.89,
+      "proteinPerGram": 0.13
     },
     {
       "id": "ing_chia_seeds",
       "name": "Chia seeds",
       "calorieType": "perGram",
-      "calPerGram": 4.86
+      "calPerGram": 4.86,
+      "proteinPerGram": 0.17
     },
     {
       "id": "ing_mixed_fruit",
       "name": "Mixed fruit",
       "calorieType": "perGram",
-      "calPerGram": 0.5
+      "calPerGram": 0.5,
+      "proteinPerGram": 0.007
     },
     {
       "id": "ing_pasta",
       "name": "Pasta",
       "calorieType": "perGram",
-      "calPerGram": 3.57
+      "calPerGram": 3.57,
+      "proteinPerGram": 0.13
     },
     {
       "id": "ing_mushroom",
       "name": "Mushroom",
       "calorieType": "perGram",
-      "calPerGram": 0.22
+      "calPerGram": 0.22,
+      "proteinPerGram": 0.031
     },
     {
       "id": "ing_broccoli",
       "name": "Broccoli",
       "calorieType": "perGram",
-      "calPerGram": 0.34
+      "calPerGram": 0.34,
+      "proteinPerGram": 0.028
     },
     {
       "id": "ing_cooking_oil",
       "name": "Cooking oil",
       "calorieType": "perGram",
-      "calPerGram": 8.84
+      "calPerGram": 8.84,
+      "proteinPerGram": 0.0
     },
     {
       "id": "ing_tofu",
       "name": "Tofu",
       "calorieType": "perGram",
-      "calPerGram": 0.76
+      "calPerGram": 0.76,
+      "proteinPerGram": 0.08
     },
     {
       "id": "ing_basil_paste_pesto",
       "name": "Basil paste / pesto",
       "calorieType": "perGram",
-      "calPerGram": 4.5
+      "calPerGram": 4.5,
+      "proteinPerGram": 0.04
     },
     {
       "id": "ing_tomato",
       "name": "Tomato",
       "calorieType": "perGram",
-      "calPerGram": 0.18
+      "calPerGram": 0.18,
+      "proteinPerGram": 0.009
     },
     {
       "id": "ing_bell_pepper",
       "name": "Bell pepper",
       "calorieType": "perGram",
-      "calPerGram": 0.2
+      "calPerGram": 0.2,
+      "proteinPerGram": 0.01
     },
     {
       "id": "ing_paneer",
       "name": "paneer",
       "calorieType": "perGram",
-      "calPerGram": 3.2
+      "calPerGram": 3.2,
+      "proteinPerGram": 0.18
     },
     {
       "id": "ing_greek_yogurt_oikos_pro",
       "name": "Greek yogurt oikos pro",
       "calorieType": "perGram",
-      "calPerGram": 1.0
+      "calPerGram": 1.0,
+      "proteinPerGram": 0.15
     },
     {
       "id": "ing_roti",
       "name": "Roti",
       "calorieType": "perGram",
-      "calPerGram": 3.0
+      "calPerGram": 3.0,
+      "proteinPerGram": 0.08
     }
   ],
   "mealTemplates": [
@@ -173,45 +199,52 @@
           "name": "chickpeas",
           "quantity": 227,
           "qtyType": "grams",
-          "fixedCal": 778
+          "fixedCal": 778,
+          "proteinG": 15.89
         },
         {
           "ingredientId": "ing_potato",
           "name": "Potato",
           "quantity": 150,
           "qtyType": "grams",
-          "fixedCal": 150
+          "fixedCal": 150,
+          "proteinG": 3.0
         },
         {
           "ingredientId": "ing_yogurt",
           "name": "Yogurt",
           "quantity": 90,
           "qtyType": "grams",
-          "fixedCal": 80
+          "fixedCal": 80,
+          "proteinG": 3.15
         },
         {
           "ingredientId": "ing_onion",
           "name": "Onion",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 45
+          "fixedCal": 45,
+          "proteinG": 1.24
         },
         {
           "ingredientId": "ing_coriander",
           "name": "Coriander",
           "quantity": 20,
           "qtyType": "grams",
-          "fixedCal": 5
+          "fixedCal": 5,
+          "proteinG": 0.42
         },
         {
           "ingredientId": "ing_lemon_juice",
           "name": "Lemon juice",
           "quantity": 3,
           "qtyType": "units",
-          "fixedCal": 0
+          "fixedCal": 0,
+          "proteinG": 0
         }
       ],
-      "totalCalories": 1078
+      "totalCalories": 1078,
+      "totalProtein": 23.7
     },
     {
       "id": "meal_avocado_cheese_toast",
@@ -223,24 +256,28 @@
           "name": "Cheese",
           "quantity": 2,
           "qtyType": "units",
-          "fixedCal": 160
+          "fixedCal": 160,
+          "proteinG": 10.0
         },
         {
           "ingredientId": "ing_bread",
           "name": "Bread",
           "quantity": 2,
           "qtyType": "units",
-          "fixedCal": 220
+          "fixedCal": 220,
+          "proteinG": 7.47
         },
         {
           "ingredientId": "ing_avocado",
           "name": "Avocado",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 240
+          "fixedCal": 240,
+          "proteinG": 3.0
         }
       ],
-      "totalCalories": 620
+      "totalCalories": 620,
+      "totalProtein": 20.5
     },
     {
       "id": "meal_protein_shake",
@@ -252,17 +289,20 @@
           "name": "Protein powder",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 120
+          "fixedCal": 120,
+          "proteinG": 22.11
         },
         {
           "ingredientId": "ing_milk",
           "name": "Milk",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 65
+          "fixedCal": 65,
+          "proteinG": 3.68
         }
       ],
-      "totalCalories": 185
+      "totalCalories": 185,
+      "totalProtein": 25.8
     },
     {
       "id": "meal_breakfast_oats",
@@ -274,31 +314,36 @@
           "name": "Milk",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 90
+          "fixedCal": 90,
+          "proteinG": 5.1
         },
         {
           "ingredientId": "ing_flavoured_oats",
           "name": "Flavoured oats",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 110
+          "fixedCal": 110,
+          "proteinG": 2.82
         },
         {
           "ingredientId": "ing_rolled_oats_quaker",
           "name": "Rolled oats (Quaker)",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 150
+          "fixedCal": 150,
+          "proteinG": 5.01
         },
         {
           "ingredientId": "ing_chia_seeds",
           "name": "Chia seeds",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 40
+          "fixedCal": 40,
+          "proteinG": 1.4
         }
       ],
-      "totalCalories": 350
+      "totalCalories": 350,
+      "totalProtein": 14.3
     },
     {
       "id": "meal_yogurt_fruit_bowl",
@@ -310,17 +355,20 @@
           "name": "Yogurt",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 160
+          "fixedCal": 160,
+          "proteinG": 6.3
         },
         {
           "ingredientId": "ing_mixed_fruit",
           "name": "Mixed fruit",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 170
+          "fixedCal": 170,
+          "proteinG": 2.38
         }
       ],
-      "totalCalories": 330
+      "totalCalories": 330,
+      "totalProtein": 8.7
     },
     {
       "id": "meal_pasta",
@@ -332,52 +380,60 @@
           "name": "Pasta",
           "quantity": 200,
           "qtyType": "grams",
-          "fixedCal": 714
+          "fixedCal": 714,
+          "proteinG": 26.0
         },
         {
           "ingredientId": "ing_mushroom",
           "name": "Mushroom",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 50
+          "fixedCal": 50,
+          "proteinG": 7.05
         },
         {
           "ingredientId": "ing_onion",
           "name": "Onion",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 45
+          "fixedCal": 45,
+          "proteinG": 1.24
         },
         {
           "ingredientId": "ing_broccoli",
           "name": "Broccoli",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 40
+          "fixedCal": 40,
+          "proteinG": 3.29
         },
         {
           "ingredientId": "ing_cooking_oil",
           "name": "Cooking oil",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 120
+          "fixedCal": 120,
+          "proteinG": 0.0
         },
         {
           "ingredientId": "ing_tofu",
           "name": "Tofu",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 360
+          "fixedCal": 360,
+          "proteinG": 37.89
         },
         {
           "ingredientId": "ing_basil_paste_pesto",
           "name": "Basil paste / pesto",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 240
+          "fixedCal": 240,
+          "proteinG": 2.13
         }
       ],
-      "totalCalories": 1569
+      "totalCalories": 1569,
+      "totalProtein": 77.6
     },
     {
       "id": "meal_kadai_paneer",
@@ -389,45 +445,52 @@
           "name": "Onion",
           "quantity": 3.5,
           "qtyType": "units",
-          "fixedCal": 154
+          "fixedCal": 154,
+          "proteinG": 4.23
         },
         {
           "ingredientId": "ing_tomato",
           "name": "Tomato",
           "quantity": 2.5,
           "qtyType": "units",
-          "fixedCal": 55
+          "fixedCal": 55,
+          "proteinG": 2.75
         },
         {
           "ingredientId": "ing_bell_pepper",
           "name": "Bell pepper",
           "quantity": 2,
           "qtyType": "units",
-          "fixedCal": 48
+          "fixedCal": 48,
+          "proteinG": 2.4
         },
         {
           "ingredientId": "ing_paneer",
           "name": "paneer",
           "quantity": 450,
           "qtyType": "grams",
-          "fixedCal": 1440
+          "fixedCal": 1440,
+          "proteinG": 81.0
         },
         {
           "ingredientId": "ing_cooking_oil",
           "name": "Cooking oil",
           "quantity": 1,
           "qtyType": "units",
-          "fixedCal": 200
+          "fixedCal": 200,
+          "proteinG": 0.0
         },
         {
           "ingredientId": "ing_greek_yogurt_oikos_pro",
           "name": "Greek yogurt oikos pro",
           "quantity": 150,
           "qtyType": "grams",
-          "fixedCal": 150
+          "fixedCal": 150,
+          "proteinG": 22.5
         }
       ],
-      "totalCalories": 2050
+      "totalCalories": 2050,
+      "totalProtein": 112.9
     }
   ],
   "foodLogEntries": [
@@ -438,7 +501,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 980
+      "calories": 980,
+      "protein": null
     },
     {
       "id": "log_2026-11-28_import",
@@ -447,7 +511,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 1050
+      "calories": 1050,
+      "protein": null
     },
     {
       "id": "log_2026-11-29_import",
@@ -456,7 +521,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 1500
+      "calories": 1500,
+      "protein": null
     },
     {
       "id": "log_2026-11-30_import",
@@ -465,7 +531,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 2170
+      "calories": 2170,
+      "protein": null
     },
     {
       "id": "log_2026-12-01_import",
@@ -474,7 +541,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 2360
+      "calories": 2360,
+      "protein": null
     },
     {
       "id": "log_2026-12-02_import",
@@ -483,7 +551,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 1590
+      "calories": 1590,
+      "protein": null
     },
     {
       "id": "log_2026-12-03_import",
@@ -492,7 +561,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 2000
+      "calories": 2000,
+      "protein": null
     },
     {
       "id": "log_2026-12-04_import",
@@ -501,7 +571,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 1650
+      "calories": 1650,
+      "protein": null
     },
     {
       "id": "log_2026-12-05_import",
@@ -510,7 +581,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 1970
+      "calories": 1970,
+      "protein": null
     },
     {
       "id": "log_2026-12-06_import",
@@ -519,7 +591,8 @@
       "refId": null,
       "label": "Imported from notes",
       "servingsOrWeight": null,
-      "calories": 2000
+      "calories": 2000,
+      "protein": null
     }
   ],
   "workoutSplits": [

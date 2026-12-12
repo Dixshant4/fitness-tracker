@@ -150,29 +150,40 @@ export async function seedIfEmpty() {
   return true;
 }
 
-// Earlier versions of this app stored some ingredients as "perUnit" (fixed
-// calories per piece/slice/serving). The app moved to per-gram-only
-// ingredients, so this patches up any such leftover records on an existing
-// install - seedIfEmpty() only runs once (when the store is empty), so a
-// phone that already seeded the old data would otherwise keep broken
-// records forever.
-const LEGACY_NUTRITION_PER_100G = {
-  onion: 40, tomato: 18, "bell pepper": 20, broccoli: 34,
-  cheese: 400, bread: 265, "protein powder": 380, milk: 60,
-  mandarin: 47, "flavoured oats": 390, "rolled oats (quaker)": 389,
-  "chia seeds": 486, "mixed fruit": 50, mushroom: 22, "cooking oil": 884,
-  tofu: 76, "basil paste / pesto": 450, roti: 300, avocado: 160,
+// seedIfEmpty() only runs once (when the store is empty), so a phone that
+// already seeded an older data shape needs these patched up on every load,
+// not just at first install. Two generations of schema to account for:
+//  1. "perUnit" (oldest) -> renamed straight across to "perServing", which
+//     has the same shape (calPerUnit/unitLabel -> calPerServing/servingLabel).
+//  2. "perGram" ingredients missing proteinPerGram (shipped before protein
+//     tracking existed) -> backfilled from a name-based estimate table.
+const LEGACY_PROTEIN_PER_100G = {
+  chickpeas: 7, potato: 2, yogurt: 3.5, onion: 1.1, coriander: 2.1,
+  cheese: 25, bread: 9, avocado: 2, "protein powder": 70, milk: 3.4,
+  mandarin: 0.8, "flavoured oats": 10, "rolled oats (quaker)": 13,
+  "chia seeds": 17, "mixed fruit": 0.7, pasta: 13, mushroom: 3.1,
+  broccoli: 2.8, "cooking oil": 0, tofu: 8, "basil paste / pesto": 4,
+  tomato: 0.9, "bell pepper": 1, paneer: 18, "greek yogurt oikos pro": 15,
+  roti: 8,
 };
 
 export async function migrateLegacyIngredients() {
   const ingredients = await getAll("ingredients");
-  const legacy = ingredients.filter((i) => i.calorieType === "perUnit");
-  if (!legacy.length) return 0;
+  let migrated = 0;
 
-  for (const ing of legacy) {
-    const per100g = LEGACY_NUTRITION_PER_100G[ing.name.toLowerCase()] ?? 150;
-    const migrated = { id: ing.id, name: ing.name, calorieType: "perGram", calPerGram: per100g / 100 };
-    await put("ingredients", migrated);
+  for (const ing of ingredients) {
+    if (ing.calorieType === "perUnit") {
+      await put("ingredients", {
+        id: ing.id, name: ing.name, calorieType: "perServing",
+        calPerServing: ing.calPerUnit ?? 0, proteinPerServing: 0,
+        servingLabel: ing.unitLabel || "serving",
+      });
+      migrated++;
+    } else if (ing.calorieType === "perGram" && ing.proteinPerGram == null) {
+      const per100g = LEGACY_PROTEIN_PER_100G[ing.name.toLowerCase()] ?? 3;
+      await put("ingredients", { ...ing, proteinPerGram: per100g / 100 });
+      migrated++;
+    }
   }
-  return legacy.length;
+  return migrated;
 }

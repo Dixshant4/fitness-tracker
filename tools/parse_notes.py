@@ -89,6 +89,20 @@ NUTRITION_PER_100G = {
 }
 GENERIC_FALLBACK_PER_100G = 150  # unknown food with no recorded weight - very rough, edit in Settings
 
+# Protein (g) per 100g - also generic reference estimates, covering every
+# ingredient the parser produces (both the real-weight ones like chickpeas and
+# the estimated ones like avocado above). Edit in Settings to match real labels.
+PROTEIN_PER_100G = {
+    "chickpeas": 7, "potato": 2, "yogurt": 3.5, "onion": 1.1, "coriander": 2.1,
+    "cheese": 25, "bread": 9, "avocado": 2, "protein powder": 70, "milk": 3.4,
+    "mandarin": 0.8, "flavoured oats": 10, "rolled oats (quaker)": 13,
+    "chia seeds": 17, "mixed fruit": 0.7, "pasta": 13, "mushroom": 3.1,
+    "broccoli": 2.8, "cooking oil": 0, "tofu": 8, "basil paste / pesto": 4,
+    "tomato": 0.9, "bell pepper": 1, "paneer": 18, "greek yogurt oikos pro": 15,
+    "roti": 8,
+}
+GENERIC_FALLBACK_PROTEIN_PER_100G = 3
+
 
 def canonical_ingredient_name(raw_name):
     return NAME_ALIASES.get(raw_name.strip().lower(), raw_name.strip().title())
@@ -96,6 +110,11 @@ def canonical_ingredient_name(raw_name):
 
 def estimate_cal_per_gram(canonical_name):
     per_100g = NUTRITION_PER_100G.get(canonical_name.lower(), GENERIC_FALLBACK_PER_100G)
+    return per_100g / 100.0
+
+
+def estimate_protein_per_gram(canonical_name):
+    per_100g = PROTEIN_PER_100G.get(canonical_name.lower(), GENERIC_FALLBACK_PROTEIN_PER_100G)
     return per_100g / 100.0
 
 
@@ -156,6 +175,7 @@ def get_or_create_ingredient(registry, order, name, calorie_type, cal_per_gram=N
     }
     if calorie_type == "perGram":
         ing["calPerGram"] = round(cal_per_gram, 4)
+        ing["proteinPerGram"] = round(estimate_protein_per_gram(name), 4)
     registry[key] = ing
     order.append(key)
     return ing_id, ing
@@ -181,55 +201,58 @@ def parse_component_line(line, meal_name, registry, order):
             if not grams:
                 continue
             cal_per_gram = cal / grams if cal is not None else 0
-            ing_id, _ = get_or_create_ingredient(registry, order, name.strip(), "perGram",
-                                                  cal_per_gram=cal_per_gram)
+            ing_id, ing = get_or_create_ingredient(registry, order, name.strip(), "perGram",
+                                                     cal_per_gram=cal_per_gram)
             return {"ingredientId": ing_id, "name": name.strip(), "quantity": grams,
-                    "qtyType": "grams", "fixedCal": cal}
+                    "qtyType": "grams", "fixedCal": cal, "proteinG": round(grams * ing["proteinPerGram"], 2)}
 
         if kind == "grams_only_no_name":
             name = meal_name
             grams = parse_number(g["grams"])
             cal = parse_number(g["cal"])
             cal_per_gram = cal / grams if (cal is not None and grams) else 0
-            ing_id, _ = get_or_create_ingredient(registry, order, name, "perGram",
-                                                  cal_per_gram=cal_per_gram)
+            ing_id, ing = get_or_create_ingredient(registry, order, name, "perGram",
+                                                     cal_per_gram=cal_per_gram)
             return {"ingredientId": ing_id, "name": name, "quantity": grams,
-                    "qtyType": "grams", "fixedCal": cal}
+                    "qtyType": "grams", "fixedCal": cal, "proteinG": round(grams * ing["proteinPerGram"], 2)}
 
         if kind == "count_name_cal":
             name = g["name"].strip()
             count = parse_number(g["count"])
             cal = parse_number(g["cal"])
             canon = canonical_ingredient_name(name)
-            ing_id, _ = get_or_create_ingredient(registry, order, canon, "perGram",
-                                                  cal_per_gram=estimate_cal_per_gram(canon))
+            ing_id, ing = get_or_create_ingredient(registry, order, canon, "perGram",
+                                                     cal_per_gram=estimate_cal_per_gram(canon))
+            implied_grams = (cal / ing["calPerGram"]) if (cal and ing["calPerGram"]) else 0
             return {"ingredientId": ing_id, "name": canon, "quantity": count,
-                    "qtyType": "units", "fixedCal": cal}
+                    "qtyType": "units", "fixedCal": cal, "proteinG": round(implied_grams * ing["proteinPerGram"], 2)}
 
         if kind == "name_cal_per_piece":
             name = g["name"].strip()
             cal = parse_number(g["cal"])
             canon = canonical_ingredient_name(name)
-            ing_id, _ = get_or_create_ingredient(registry, order, canon, "perGram",
-                                                  cal_per_gram=estimate_cal_per_gram(canon))
+            ing_id, ing = get_or_create_ingredient(registry, order, canon, "perGram",
+                                                     cal_per_gram=estimate_cal_per_gram(canon))
+            implied_grams = (cal / ing["calPerGram"]) if (cal and ing["calPerGram"]) else 0
             return {"ingredientId": ing_id, "name": canon, "quantity": 1,
-                    "qtyType": "units", "fixedCal": cal}
+                    "qtyType": "units", "fixedCal": cal, "proteinG": round(implied_grams * ing["proteinPerGram"], 2)}
 
         if kind == "name_count_unit_no_cal":
             name = g["name"].strip()
             count = parse_number(g["count"])
             ing_id, _ = get_or_create_ingredient(registry, order, name, "none")
             return {"ingredientId": ing_id, "name": name, "quantity": count,
-                    "qtyType": "units", "fixedCal": 0}
+                    "qtyType": "units", "fixedCal": 0, "proteinG": 0}
 
         if kind == "name_cal_no_count":
             name = g["name"].strip()
             cal = parse_number(g["cal"])
             canon = canonical_ingredient_name(name)
-            ing_id, _ = get_or_create_ingredient(registry, order, canon, "perGram",
-                                                  cal_per_gram=estimate_cal_per_gram(canon))
+            ing_id, ing = get_or_create_ingredient(registry, order, canon, "perGram",
+                                                     cal_per_gram=estimate_cal_per_gram(canon))
+            implied_grams = (cal / ing["calPerGram"]) if (cal and ing["calPerGram"]) else 0
             return {"ingredientId": ing_id, "name": canon, "quantity": 1,
-                    "qtyType": "units", "fixedCal": cal}
+                    "qtyType": "units", "fixedCal": cal, "proteinG": round(implied_grams * ing["proteinPerGram"], 2)}
 
     return None
 
@@ -299,6 +322,7 @@ def parse_calorie_tracker(path):
 
             if total_cal is None:
                 total_cal = sum(c["fixedCal"] or 0 for c in components)
+            total_protein = round(sum(c.get("proteinG") or 0 for c in components), 1)
 
             meals.append({
                 "id": "meal_" + slugify(meal_name),
@@ -306,6 +330,7 @@ def parse_calorie_tracker(path):
                 "servings": servings,
                 "components": components,
                 "totalCalories": total_cal,
+                "totalProtein": total_protein,
             })
         else:
             # standalone ingredient-only line (e.g. "Mandarin: 40 per piece", "Roti: 150 Cals")
@@ -372,6 +397,7 @@ def parse_day_wise(path):
                 "label": "Imported from notes",
                 "servingsOrWeight": None,
                 "calories": total,
+                "protein": None,
             })
             current = entries[-1]
             continue

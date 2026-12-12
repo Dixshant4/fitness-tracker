@@ -112,37 +112,53 @@ export async function render(root) {
 }
 
 function openIngredientEditSheet(root, ing) {
-  const isPerGram = ing.calorieType === "perGram";
+  const type = ing.calorieType;
   const html = `
     <h2>Edit ingredient</h2>
     <div class="field"><label>Name</label><input id="ie-name" value="${esc(ing.name)}" /></div>
     <div class="field"><label>Calorie type</label>
       <select id="ie-type">
-        <option value="perGram" ${isPerGram ? "selected" : ""}>Has calories (weighed in grams)</option>
-        <option value="none" ${!isPerGram ? "selected" : ""}>No significant calories</option>
+        <option value="perGram" ${type === "perGram" ? "selected" : ""}>Per 100g (weighed each time)</option>
+        <option value="perServing" ${type === "perServing" ? "selected" : ""}>Per serving (counted each time)</option>
+        <option value="none" ${type === "none" ? "selected" : ""}>No significant calories</option>
       </select>
     </div>
-    <div class="field" id="ie-value-field" ${isPerGram ? "" : "hidden"}>
+    <div class="field" id="ie-per100-fields" ${type === "perGram" ? "" : "hidden"}>
       <label>Calories per 100g</label>
-      <input id="ie-value" type="number" inputmode="decimal" value="${isPerGram ? round(ing.calPerGram * 100) : ""}" />
+      <input id="ie-cal100" type="number" inputmode="decimal" value="${type === "perGram" ? round(ing.calPerGram * 100) : ""}" />
+      <label style="margin-top:10px">Protein per 100g (g)</label>
+      <input id="ie-protein100" type="number" inputmode="decimal" value="${type === "perGram" ? round((ing.proteinPerGram || 0) * 100) : ""}" />
+    </div>
+    <div class="field" id="ie-serving-fields" ${type === "perServing" ? "" : "hidden"}>
+      <label>Calories per serving</label>
+      <input id="ie-cal-serving" type="number" inputmode="decimal" value="${type === "perServing" ? round(ing.calPerServing) : ""}" />
+      <label style="margin-top:10px">Protein per serving (g)</label>
+      <input id="ie-protein-serving" type="number" inputmode="decimal" value="${type === "perServing" ? round(ing.proteinPerServing || 0) : ""}" />
+      <label style="margin-top:10px">Serving label (e.g. slice, piece)</label>
+      <input id="ie-serving-label" value="${type === "perServing" ? esc(ing.servingLabel || "") : ""}" />
     </div>
     <button class="btn btn-primary btn-block" id="ie-save">Save</button>
   `;
   openSheet(html, (content) => {
     const typeSel = content.querySelector("#ie-type");
-    const valueField = content.querySelector("#ie-value-field");
+    const per100Fields = content.querySelector("#ie-per100-fields");
+    const servingFields = content.querySelector("#ie-serving-fields");
     typeSel.addEventListener("change", () => {
-      valueField.hidden = typeSel.value === "none";
+      per100Fields.hidden = typeSel.value !== "perGram";
+      servingFields.hidden = typeSel.value !== "perServing";
     });
     content.querySelector("#ie-save").addEventListener("click", async () => {
       const name = content.querySelector("#ie-name").value.trim();
-      const type = typeSel.value;
+      const newType = typeSel.value;
       if (!name) return;
-      const updated = { ...ing, name, calorieType: type };
-      if (type === "perGram") {
-        updated.calPerGram = (parseFloat(content.querySelector("#ie-value").value) || 0) / 100;
-      } else {
-        delete updated.calPerGram;
+      const updated = { id: ing.id, name, calorieType: newType };
+      if (newType === "perGram") {
+        updated.calPerGram = (parseFloat(content.querySelector("#ie-cal100").value) || 0) / 100;
+        updated.proteinPerGram = (parseFloat(content.querySelector("#ie-protein100").value) || 0) / 100;
+      } else if (newType === "perServing") {
+        updated.calPerServing = parseFloat(content.querySelector("#ie-cal-serving").value) || 0;
+        updated.proteinPerServing = parseFloat(content.querySelector("#ie-protein-serving").value) || 0;
+        updated.servingLabel = content.querySelector("#ie-serving-label").value.trim() || "serving";
       }
       await put("ingredients", updated);
       closeSheet();
@@ -156,6 +172,7 @@ function openMealEditSheet(root, meal) {
     <h2>Edit meal</h2>
     <div class="field"><label>Name</label><input id="me-name" value="${esc(meal.name)}" /></div>
     <div class="field"><label>Total calories (whole recipe)</label><input id="me-cal" type="number" inputmode="numeric" value="${round(meal.totalCalories)}" /></div>
+    <div class="field"><label>Total protein in grams (whole recipe)</label><input id="me-protein" type="number" inputmode="numeric" value="${round(meal.totalProtein || 0)}" /></div>
     <div class="field"><label>Servings</label><input id="me-servings" type="number" inputmode="numeric" value="${meal.servings}" /></div>
     <button class="btn btn-primary btn-block" id="me-save">Save</button>
   `;
@@ -163,9 +180,10 @@ function openMealEditSheet(root, meal) {
     content.querySelector("#me-save").addEventListener("click", async () => {
       const name = content.querySelector("#me-name").value.trim();
       const cal = parseFloat(content.querySelector("#me-cal").value);
+      const protein = parseFloat(content.querySelector("#me-protein").value) || 0;
       const servings = parseFloat(content.querySelector("#me-servings").value) || 1;
       if (!name || !cal) return;
-      await put("mealTemplates", { ...meal, name, totalCalories: cal, servings });
+      await put("mealTemplates", { ...meal, name, totalCalories: cal, totalProtein: protein, servings });
       closeSheet();
       render(root);
     });
